@@ -15,6 +15,13 @@ El proyecto utiliza tres fuentes de datos principales que permiten un análisis 
 - `stg_users`: Perfiles demográficos anonimizados (género, localización).
 - `stg_user_scores`: Más de 50,000 interacciones reales con puntuaciones y estados.
 
+**Nota sobre el Dataset:** Debido al tamaño de los archivos originales y las políticas de almacenamiento de GitHub, los archivos `.csv` no se incluyen en este repositorio. 
+
+**Instrucciones de descarga:**
+1. Descargue el dataset completo desde Kaggle: [MyAnimeList Dataset (2018)](https://www.kaggle.com/datasets/azathoth42/myanimelist).
+2. Extraiga los archivos `AnimeList.csv`, `UserList.csv` y `UserAnimeList.csv`.
+3. Colóquelos dentro de la carpeta `/data` de este proyecto antes de iniciar el proceso de carga y transformación.
+
 ## 3. Preguntas de Negocio
 El análisis se ha estructurado para responder a cuatro pilares estratégicos:
 - **Q1. Dinámicas de Popularidad:** Identificar géneros y estudios que dominan el mercado por volumen de interacciones.
