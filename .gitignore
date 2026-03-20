@@ -1,0 +1,7 @@
+# Ignorar la carpeta de datos completa
+data/
+
+# Por seguridad, ignorar cualquier archivo CSV en cualquier subdirectorio
+*.csv
+*.xlsx
+*.zip
